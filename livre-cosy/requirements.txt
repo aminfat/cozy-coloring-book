@@ -1,0 +1,6 @@
+pillow>=10
+numpy>=1.26
+scipy>=1.11
+reportlab>=4
+pypdf>=4
+# + binaire système : potrace (apt-get install -y potrace)

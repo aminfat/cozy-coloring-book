@@ -1,0 +1,3 @@
+build/
+dist/apercu-*.png
+__pycache__/
