@@ -1,0 +1,77 @@
+{
+  "id": "cinematic",
+  "name": "Cinematic",
+  "tagline": "Film look: 2.39 bars, teal & orange, slow push-ins, soft dissolves",
+  "timing": {
+    "bpm": 90,
+    "cut_pattern": [
+      4
+    ],
+    "target_duration": 15
+  },
+  "speed": {
+    "base": 0.8,
+    "ramp": null
+  },
+  "motion": {
+    "pushin": 0.1,
+    "punch": 0.0,
+    "punch_decay": 0.3,
+    "punch_every_beats": 0,
+    "shake": 0,
+    "alt_zoom": 0.0,
+    "motion_blur": 0
+  },
+  "transition": {
+    "type": "fade",
+    "duration": 0.5
+  },
+  "flash": null,
+  "grade": {
+    "look": "teal_orange",
+    "strength": 0.9,
+    "effects": {
+      "grain": 0.25,
+      "vignette": 0.4,
+      "glow": 0.2,
+      "diffusion": 0.15
+    }
+  },
+  "fx": {
+    "letterbox": 2.39,
+    "rgb_split": 0
+  },
+  "captions": {
+    "font": "Bebas Neue",
+    "size": 92,
+    "primary": "#F4EDE4",
+    "highlight": "#F2A65A",
+    "outline": 0,
+    "shadow": 3,
+    "position": 0.8,
+    "uppercase": true,
+    "spacing": 8,
+    "animation": "fade",
+    "words_per_card": 4
+  },
+  "hook": {
+    "font": "Playfair Display",
+    "size": 120,
+    "color": "#F4EDE4",
+    "animation": "fade",
+    "duration": 2.5
+  },
+  "audio": {
+    "lufs": -14,
+    "music_gain_db": 0,
+    "source_gain_db": -60,
+    "duck": false,
+    "fade_out": 1.2
+  },
+  "skills": [
+    "cinetic",
+    "motionmaxxing",
+    "remotion-markup (light-leaks, color-correction)",
+    "media-use"
+  ]
+}

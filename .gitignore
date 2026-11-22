@@ -1,0 +1,2 @@
+# reel-editor: 37 MB face-recognition model used only by the optional anonymize.py
+.claude/skills/reel-editor/assets/models/face_recognition_sface_2021dec.onnx

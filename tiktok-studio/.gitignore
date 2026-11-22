@@ -1,0 +1,6 @@
+# generated LUTs (python3 tiktok-studio/engine/looks.py regenerates them)
+assets/luts/
+out/
+test-media/
+node_modules/
+__pycache__/

@@ -1,0 +1,76 @@
+{
+  "id": "luxury",
+  "name": "Luxury",
+  "tagline": "Quiet luxury: gold grade, slow motion, long dissolves, serif type, lots of air",
+  "timing": {
+    "bpm": 80,
+    "cut_pattern": [
+      4
+    ],
+    "target_duration": 15
+  },
+  "speed": {
+    "base": 0.7,
+    "ramp": null
+  },
+  "motion": {
+    "pushin": 0.08,
+    "punch": 0.0,
+    "punch_decay": 0.3,
+    "punch_every_beats": 0,
+    "shake": 0,
+    "alt_zoom": 0.0,
+    "motion_blur": 0
+  },
+  "transition": {
+    "type": "fade",
+    "duration": 0.7
+  },
+  "flash": null,
+  "grade": {
+    "look": "gold",
+    "strength": 0.85,
+    "effects": {
+      "glow": 0.3,
+      "diffusion": 0.3,
+      "vignette": 0.35,
+      "grain": 0.12
+    }
+  },
+  "fx": {
+    "letterbox": 0,
+    "rgb_split": 0
+  },
+  "captions": {
+    "font": "Playfair Display",
+    "size": 78,
+    "primary": "#F5EBDD",
+    "highlight": "#D4AF37",
+    "outline": 0,
+    "shadow": 2,
+    "position": 0.78,
+    "uppercase": false,
+    "spacing": 3,
+    "animation": "rise",
+    "words_per_card": 4
+  },
+  "hook": {
+    "font": "Playfair Display",
+    "size": 112,
+    "color": "#D4AF37",
+    "animation": "rise",
+    "duration": 2.8
+  },
+  "audio": {
+    "lufs": -16,
+    "music_gain_db": 0,
+    "source_gain_db": -60,
+    "duck": false,
+    "fade_out": 1.5
+  },
+  "skills": [
+    "motionmaxxing",
+    "cinetic",
+    "media-use"
+  ]
+}

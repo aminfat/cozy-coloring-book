@@ -1,0 +1,84 @@
+{
+  "id": "travel",
+  "name": "Travel",
+  "tagline": "Travel reel: vivid sunny grade, whip-pan slides, Ken Burns, location title cards",
+  "timing": {
+    "bpm": 115,
+    "cut_pattern": [
+      2,
+      2,
+      4
+    ],
+    "target_duration": 14
+  },
+  "speed": {
+    "base": 1.0,
+    "ramp": {
+      "curve": "ease",
+      "fast": 1.6,
+      "slow": 0.8,
+      "pieces": 6
+    }
+  },
+  "motion": {
+    "pushin": 0.09,
+    "punch": 0.05,
+    "punch_decay": 0.25,
+    "punch_every_beats": 0,
+    "shake": 0,
+    "alt_zoom": 0.0,
+    "motion_blur": 2
+  },
+  "transition": {
+    "type": "smoothleft",
+    "duration": 0.25
+  },
+  "flash": null,
+  "grade": {
+    "look": "vivid",
+    "strength": 0.85,
+    "effects": {
+      "glow": 0.15,
+      "leak": 0.25,
+      "vignette": 0.2
+    }
+  },
+  "fx": {
+    "letterbox": 0,
+    "rgb_split": 0
+  },
+  "captions": {
+    "font": "Montserrat Black",
+    "size": 84,
+    "primary": "#FFFFFF",
+    "highlight": "#FFB703",
+    "outline": 0,
+    "shadow": 0,
+    "box": "#00000080",
+    "position": 0.7,
+    "uppercase": true,
+    "spacing": 4,
+    "animation": "slide",
+    "words_per_card": 3
+  },
+  "hook": {
+    "font": "Montserrat Black",
+    "size": 130,
+    "color": "#FFFFFF",
+    "animation": "slide",
+    "duration": 2.0
+  },
+  "audio": {
+    "lufs": -14,
+    "music_gain_db": 0,
+    "source_gain_db": -60,
+    "duck": false,
+    "fade_out": 1.0
+  },
+  "skills": [
+    "vertical-shorts",
+    "remotion-maps",
+    "media-use",
+    "platform-export"
+  ]
+}

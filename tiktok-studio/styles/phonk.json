@@ -1,0 +1,90 @@
+{
+  "id": "phonk",
+  "name": "Phonk",
+  "tagline": "Dark phonk edit: crushed blacks, red accent, cut on every beat, shake + RGB split + strobe",
+  "timing": {
+    "bpm": 140,
+    "cut_pattern": [
+      2,
+      1,
+      1,
+      2,
+      1,
+      1
+    ],
+    "target_duration": 12
+  },
+  "speed": {
+    "base": 1.0,
+    "ramp": {
+      "curve": "drop",
+      "fast": 1.8,
+      "slow": 0.6,
+      "pieces": 6
+    }
+  },
+  "motion": {
+    "pushin": 0.0,
+    "punch": 0.18,
+    "punch_decay": 0.12,
+    "punch_every_beats": 1,
+    "shake": 22,
+    "alt_zoom": 0.0,
+    "motion_blur": 2
+  },
+  "transition": {
+    "type": "cut",
+    "duration": 0
+  },
+  "flash": {
+    "color": "white",
+    "every_segments": 1,
+    "duration": 0.05
+  },
+  "grade": {
+    "look": "phonk_crush",
+    "strength": 1.0,
+    "effects": {
+      "grain": 0.5,
+      "vignette": 0.6,
+      "sharpen": 0.25
+    }
+  },
+  "fx": {
+    "letterbox": 0,
+    "rgb_split": 7
+  },
+  "captions": {
+    "font": "Anton",
+    "size": 140,
+    "primary": "#FFFFFF",
+    "highlight": "#FF1E3C",
+    "outline": 8,
+    "shadow": 0,
+    "position": 0.55,
+    "uppercase": true,
+    "spacing": 2,
+    "animation": "slam",
+    "words_per_card": 1
+  },
+  "hook": {
+    "font": "Anton",
+    "size": 190,
+    "color": "#FF1E3C",
+    "animation": "slam",
+    "duration": 1.0
+  },
+  "audio": {
+    "lufs": -12,
+    "music_gain_db": 0,
+    "source_gain_db": -60,
+    "duck": false,
+    "fade_out": 0.3
+  },
+  "skills": [
+    "vertical-shorts",
+    "audio-mixing",
+    "hyperframes (beats)",
+    "remotion-markup (sfx)"
+  ]
+}

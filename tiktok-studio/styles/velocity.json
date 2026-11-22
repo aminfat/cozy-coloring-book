@@ -1,0 +1,87 @@
+{
+  "id": "velocity",
+  "name": "Velocity",
+  "tagline": "Velocity edit: speed ramps fast-slow-fast, beat punches, motion blur, flashes",
+  "timing": {
+    "bpm": 128,
+    "cut_pattern": [
+      2,
+      2,
+      1,
+      1,
+      2
+    ],
+    "target_duration": 12
+  },
+  "speed": {
+    "base": 1.0,
+    "ramp": {
+      "curve": "velocity",
+      "fast": 2.6,
+      "slow": 0.45,
+      "pieces": 8
+    }
+  },
+  "motion": {
+    "pushin": 0.0,
+    "punch": 0.14,
+    "punch_decay": 0.18,
+    "punch_every_beats": 1,
+    "shake": 6,
+    "alt_zoom": 0.0,
+    "motion_blur": 3
+  },
+  "transition": {
+    "type": "zoomin",
+    "duration": 0.18
+  },
+  "flash": {
+    "color": "white",
+    "every_segments": 2,
+    "duration": 0.08
+  },
+  "grade": {
+    "look": "punch",
+    "strength": 0.85,
+    "effects": {
+      "sharpen": 0.3,
+      "vignette": 0.3
+    }
+  },
+  "fx": {
+    "letterbox": 0,
+    "rgb_split": 0
+  },
+  "captions": {
+    "font": "Anton",
+    "size": 128,
+    "primary": "#FFFFFF",
+    "highlight": "#00E5FF",
+    "outline": 7,
+    "shadow": 0,
+    "position": 0.58,
+    "uppercase": true,
+    "spacing": 0,
+    "animation": "pop",
+    "words_per_card": 1
+  },
+  "hook": {
+    "font": "Anton",
+    "size": 170,
+    "color": "#FFFFFF",
+    "animation": "pop",
+    "duration": 1.2
+  },
+  "audio": {
+    "lufs": -14,
+    "music_gain_db": 0,
+    "source_gain_db": -60,
+    "duck": false,
+    "fade_out": 0.4
+  },
+  "skills": [
+    "vertical-shorts",
+    "remotion-markup (motion-blur, transitions)",
+    "audio-mixing"
+  ]
+}

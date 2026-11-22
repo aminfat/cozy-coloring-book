@@ -1,0 +1,81 @@
+{
+  "id": "podcast",
+  "name": "Podcast",
+  "tagline": "Podcast clip: original voice, jump-cut punch-ins, karaoke word captions, ducked music",
+  "timing": {
+    "bpm": 60,
+    "cut_pattern": [
+      3,
+      4,
+      3,
+      5
+    ],
+    "target_duration": 15,
+    "sequential": true
+  },
+  "speed": {
+    "base": 1.0,
+    "ramp": null
+  },
+  "motion": {
+    "pushin": 0.03,
+    "punch": 0.0,
+    "punch_decay": 0.3,
+    "punch_every_beats": 0,
+    "shake": 0,
+    "alt_zoom": 0.14,
+    "motion_blur": 0
+  },
+  "transition": {
+    "type": "cut",
+    "duration": 0
+  },
+  "flash": null,
+  "grade": {
+    "look": "clean",
+    "strength": 0.7,
+    "effects": {
+      "sharpen": 0.25
+    }
+  },
+  "fx": {
+    "letterbox": 0,
+    "rgb_split": 0,
+    "progress_bar": "#FFD400"
+  },
+  "captions": {
+    "font": "Montserrat Black",
+    "size": 96,
+    "primary": "#FFFFFF",
+    "highlight": "#FFD400",
+    "outline": 6,
+    "shadow": 2,
+    "position": 0.66,
+    "uppercase": true,
+    "spacing": 0,
+    "animation": "karaoke",
+    "words_per_card": 3
+  },
+  "hook": {
+    "font": "Montserrat Black",
+    "size": 104,
+    "color": "#FFFFFF",
+    "box": "#000000B0",
+    "animation": "pop",
+    "duration": 2.0
+  },
+  "audio": {
+    "lufs": -14,
+    "music_gain_db": -20,
+    "source_gain_db": 0,
+    "duck": true,
+    "fade_out": 0.5
+  },
+  "skills": [
+    "reel-editor",
+    "captions-subtitles",
+    "remotion-captions",
+    "audio-mixing",
+    "watch-video"
+  ]
+}
