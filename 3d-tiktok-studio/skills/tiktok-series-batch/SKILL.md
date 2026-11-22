@@ -24,14 +24,16 @@ result and stays for the last, most extreme one (red label with "???"). The acti
    `studio run $STUDIO_HOME/lib/series.py -- --concept $STUDIO_HOME/series/<slug>.py --sim-only`
    Read the per-variant `track` / `hits`. Every variant must differ visibly from the previous one
    (height, width, displaced objects...). Add your own metric in a scratch script when needed (see the
-   tower test: count planks moved > 0.1 m). Tune until it is monotonic; the payoff must be extreme.
+   tower test: count planks moved > 0.1 m). Tune until it is monotonic; the payoff must be extreme. The **final shape/state** must change
+   between variants (not only fall speed or timing) - a single frame of each variant must tell them apart.
 4. Look-dev: `--only 0,4 --stills 1 --quality tiktok --pct 50`, open the PNGs, fix framing (hero centred,
    nothing important in the top 18 % where the label sits or the bottom 20 %).
 5. Render all: `nohup bash $STUDIO_HOME/scripts/make_batch.sh $STUDIO_HOME/renders/<batch> c1.py c2.py c3.py
    > $STUDIO_HOME/logs/<batch>.log 2>&1 &` (~5-8 s per 540×960 frame on 4 CPU cores, ≈ 1 h per video;
    output upscaled to 1080×1920 H.264 30 fps with synthesised impact SFX). Wait with a background
    `until` loop on the log, never by sleeping in the foreground.
-6. QA each video: `studio edit probe` → `"tiktok_ok": true`; open `sheet.jpg`; check labels are readable.
+6. QA each video: `studio edit probe` → `"tiktok_ok": true`; open `sheet.jpg`; check every segment shows its
+   label. To fix labels/cut without re-rendering: `studio run $STUDIO_HOME/lib/series.py -- --concept <c.py> --out <dir> --reedit 1`.
 7. Deliver: send each MP4 + `cover.jpg` with SendUserFile, and give the caption/hashtags from `post.txt`.
    Append the 3 concepts to `series/log.json`, tick them `[x]` in IDEAS.md, add 3 fresh ideas to the bank,
    commit the concept files + log (never the MP4s) and push.

@@ -40,3 +40,10 @@ Statut : `[x]` = déjà produit (voir `log.json`), `[ ]` = disponible.
 | 22 | [ ] | Gravité inversée | TERRE → 0 G → -1 G → -5 G → ??? | billes dans boîte en verre | collées au plafond puis retombent |
 | 23 | [ ] | Densité | LIÈGE → BOIS → PIERRE → FER → OR ??? | cube tombe sur trampoline (cloth tendu) | traverse le trampoline |
 | 24 | [ ] | Tour de cubes | 3 → 5 → 10 → 20 → 50 CUBES ??? | même bille chrome 5 kg | avalanche de cubes |
+| 25 | [ ] | Température | -50° → 0° → 20° → 60° → 500° ??? | cube de gelée qui ramollit sur grille chromée | coule à travers la grille |
+| 26 | [ ] | Nombre de couches | 1 → 3 → 10 → 30 → 100 FILMS ??? | bille chrome sur filets de tissu tendus (cloth) | traverse tout / s'arrête au 100e |
+| 27 | [ ] | Taille de l'anneau | 2X → 1.5X → 1X → 0.7X → 0.3X ??? | même gelée, anneaux de marbre de plus en plus petits | « spaghetti » de gelée |
+
+Leçon batch01 (Gravité) : les variantes du milieu (Mars/Terre/Jupiter) ne différaient que par la vitesse
+de chute, la forme finale était identique → peu lisible sur une image. Chaque variante doit changer la
+**forme ou l'état final** (largeur, hauteur, objets déplacés), pas seulement le timing.
