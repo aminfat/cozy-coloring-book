@@ -1,0 +1,8 @@
+{
+  "format": "variable-series (see IDEAS.md rules)",
+  "produced": [
+    {"date": "2026-11-22", "batch": "batch01", "concept": "softness", "idea": 1, "title": "Mollesse"},
+    {"date": "2026-11-22", "batch": "batch01", "concept": "weight", "idea": 2, "title": "Poids"},
+    {"date": "2026-11-22", "batch": "batch01", "concept": "gravity", "idea": 3, "title": "Gravité"}
+  ]
+}

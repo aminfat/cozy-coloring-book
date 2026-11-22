@@ -29,7 +29,7 @@ while IFS='|' read -r name url commit license role skills; do
 done < "$SRC/repos.lock"
 
 echo "2. Studio runtime -> $STUDIO_HOME"
-cp -R "$SRC/bin" "$SRC/lib" "$SRC/scripts" "$STUDIO_HOME/"
+cp -R "$SRC/bin" "$SRC/lib" "$SRC/scripts" "$SRC/series" "$STUDIO_HOME/"
 cp "$SRC/repos.lock" "$STUDIO_HOME/"
 chmod +x "$STUDIO_HOME"/bin/*
 [ -f "$STUDIO_HOME/vendor/RoboDrozd_wiggy/Wiggy 0.2.1.blend" ] && \

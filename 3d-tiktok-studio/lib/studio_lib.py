@@ -857,6 +857,7 @@ def bake_fluids():
 QUALITY = {
     # samples, percentage, max bounces, transmission bounces, caustics
     "draft":   (16, 50, 6, 8, False),
+    "tiktok":  (16, 50, 6, 8, False),   # series production: 540x960 + OIDN, upscaled to 1080x1920
     "preview": (32, 100, 8, 10, False),
     "final":   (128, 100, 12, 16, True),
     "glass":   (256, 100, 16, 32, True),
