@@ -89,18 +89,28 @@ def synth_sfx(path, seconds, hits, fps, sr=44100, seed=1):
 
 
 def label_filter(text, payoff):
-    esc = text.replace("\\", "\\\\").replace(":", "\\:").replace("'", "’").replace("%", "\\%")
+    esc = text.replace("\\", "\\\\").replace(":", "\\:").replace("'", "’")
     color = "0xff2a2a" if payoff else "white"
     font = f"fontfile='{FONT}':" if FONT else ""
-    return (f"drawtext={font}text='{esc}':fontsize=104:fontcolor={color}:x=(w-text_w)/2:y=h*0.105:"
+    return (f"drawtext={font}expansion=none:text='{esc}':fontsize=104:fontcolor={color}:x=(w-text_w)/2:y=h*0.105:"
             f"shadowcolor=black@0.45:shadowx=0:shadowy=6:borderw=2:bordercolor=black@0.25")
 
 
+def label_clip(raw, sfx, clip, v):
+    """Burn the big variable label + mux SFX. ffmpeg drawtext errors are fatal here (no silent unlabeled clip)."""
+    r = subprocess.run(["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", "-i", raw, "-i", sfx,
+                        "-vf", label_filter(v["label"], v.get("payoff")), "-c:v", "libx264", "-preset", "slow",
+                        "-crf", "17", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-shortest", clip],
+                       capture_output=True, text=True)
+    if r.returncode or r.stderr.strip():
+        raise RuntimeError(f"label failed for {v['label']!r}: {r.stderr.strip()[:400]}")
+
+
 def main():
-    a = S.args(seconds=4.0, fps=30, quality="preview", concept="", only="", seg=0.0)   # --stills any = impact stills
+    a = S.args(seconds=4.0, fps=30, quality="preview", concept="", only="", seg=0.0, reedit=0)   # --stills any = impact stills
     concept = runpy.run_path(os.path.abspath(a.concept))
     name = os.path.splitext(os.path.basename(a.concept))[0]
-    out = a.out or os.path.join(S.STUDIO_HOME, "renders", "series", name)
+    out = os.path.abspath(a.out or os.path.join(S.STUDIO_HOME, "renders", "series", name))
     os.makedirs(out, exist_ok=True)
     seg_s = a.seg or concept.get("SEGMENT_SECONDS", a.seconds)
     variants = concept["VARIANTS"]
@@ -109,6 +119,11 @@ def main():
     for i in idx:
         v = variants[i]
         S.log(f"=== variant {i}: {v['label']}")
+        seg_dir = os.path.join(out, f"seg{i}")
+        raw, sfx, clip = (os.path.join(seg_dir, n) for n in ("raw.mp4", "sfx.wav", "clip.mp4"))
+        if a.reedit and os.path.exists(raw) and os.path.exists(sfx):   # re-label/re-cut without re-rendering
+            label_clip(raw, sfx, clip, v)
+            continue
         objs = concept["build"](v, seg_s, a.fps)
         sim = S.bake_physics(verbose=False)
         hero = objs["hero"]
@@ -116,7 +131,6 @@ def main():
         track = S.track(hero, step=6)
         report[i] = {"label": v["label"], "sim_s": round(sim, 1), "hits": hits, "track": track}
         S.log(f"variant {i} hits={hits} track={track}")
-        seg_dir = os.path.join(out, f"seg{i}")
         os.makedirs(seg_dir, exist_ok=True)
         if a.sim_only:
             continue
@@ -127,14 +141,11 @@ def main():
             S.render_still(os.path.join(out, f"still_{i}_{f:03d}.png"), f)
             continue
         S.render_frames(os.path.join(seg_dir, "frames"))
-        clip = os.path.join(seg_dir, "clip.mp4")
-        sh(["python3", EDIT, "encode", os.path.join(seg_dir, "frames"), os.path.join(seg_dir, "raw.mp4"),
-            "--fps", str(a.fps)])
-        sfx = os.path.join(seg_dir, "sfx.wav")
+        sh(["python3", EDIT, "encode", os.path.join(seg_dir, "frames"), raw, "--fps", str(a.fps)])
         synth_sfx(sfx, seg_s, hits, a.fps, seed=i + 1)
-        sh(["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", "-i", os.path.join(seg_dir, "raw.mp4"),
-            "-i", sfx, "-vf", label_filter(v["label"], v.get("payoff")), "-c:v", "libx264", "-preset", "slow",
-            "-crf", "17", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-shortest", clip])
+        label_clip(raw, sfx, clip, v)
+    if a.reedit and not report:
+        report = json.load(open(os.path.join(out, "report.json")))
     json.dump(report, open(os.path.join(out, "report.json"), "w"), indent=1, default=str)
     if a.sim_only or a.stills or a.only:
         S.log(f"done ({time.time() - t0:.0f}s) - partial run, no final edit")
