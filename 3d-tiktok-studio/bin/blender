@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+# CLAUDE 3D TIKTOK STUDIO - "blender" command shim.
+# Runs the Blender CLI subset used by headless pipelines on top of the PyPI `bpy` module
+# (Blender built as a Python module). Only installed when no real Blender binary exists.
+STUDIO_HOME="${STUDIO_HOME:-$HOME/3d-studio}"
+exec "$STUDIO_HOME/.venv/bin/python" "$STUDIO_HOME/lib/blender_cli.py" "$@"

@@ -1,0 +1,24 @@
+#!/usr/bin/env bash
+# studio <script.py> [-- args]   run a scene script with Blender (bpy module) + studio_lib on path
+# studio encode|verify|...       see: studio help
+STUDIO_HOME="${STUDIO_HOME:-$HOME/3d-studio}"
+PY="$STUDIO_HOME/.venv/bin/python"
+case "${1:-help}" in
+  help|-h|--help)
+    cat <<EOF
+CLAUDE 3D TIKTOK STUDIO
+  studio run SCENE.py [-- args]       build/simulate/render a scene script (bpy + studio_lib)
+  studio encode FRAMES_DIR OUT.mp4 [--fps 30] [--slowmo 2] [--loop pingpong]
+  studio test                         stone ring + soft red ball test video
+  studio verify                       health check (skills, Blender, MCP, FFmpeg, physics)
+  studio host                         start the headless Blender host for MCP (ports 9876/9877)
+EOF
+    ;;
+  run) shift; exec "$PY" "$STUDIO_HOME/lib/run_scene.py" "$@" ;;
+  encode) shift; exec python3 "$STUDIO_HOME/lib/tiktok_edit.py" encode "$@" ;;
+  edit) shift; exec python3 "$STUDIO_HOME/lib/tiktok_edit.py" "$@" ;;
+  test) shift; exec "$PY" "$STUDIO_HOME/lib/run_scene.py" "$STUDIO_HOME/scripts/test_scene.py" "$@" ;;
+  verify) exec bash "$STUDIO_HOME/scripts/verify.sh" ;;
+  host) exec "$PY" "$STUDIO_HOME/lib/blender_host.py" ;;
+  *) exec "$PY" "$STUDIO_HOME/lib/run_scene.py" "$@" ;;
+esac

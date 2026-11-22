@@ -1,0 +1,13 @@
+# CLAUDE 3D TIKTOK STUDIO - pinned third-party sources (verified 2026-11-22).
+# name | url | commit | license | role | skills installed into ~/.claude/skills (relative paths; '-' = none)
+EL4CTEO_blender-skills|https://github.com/EL4CTEO/blender-skills|1a1cc6c49312f9f370aae86f52b7b907f29c94f6|MIT|28 Blender 5.3 skills (core, PBR, sim, render, GN...)|skills/*
+mromidev_claude-blender-skills|https://github.com/mromidev/claude-blender-skills|567116bf3514ce0e469c2cb5cb04fa974fca217a|MIT|cinematic film workflows|skills/*
+DisturbedMediaGroup_claude-animation-skill|https://github.com/DisturbedMediaGroup/claude-animation-skill|f7db48fb1ff26da363f0f3359834bf2d35915e32|MIT|camera/animation direction + anim_lib.py|.=animation-direction
+kevinbadi_blender-skills|https://github.com/kevinbadi/blender-skills|b2f0f816d320b56ae86d52597a35284e0e6cc929|none (all rights reserved by default; local install only)|camera move recipes, PolyHaven, Meshy|turntable slow-zoom dolly-rotate crane-shot dynamic-full-loop perfect-loop product-polish threejs-export blender-toolkit polyhaven-studio-setup polyhaven-texture-apply polyhaven-material-swap polyhaven-scene-builder polyhaven-hdri-showcase image-to-3d multi-image-to-3d
+madhavsomani_animation-skills|https://github.com/madhavsomani/animation-skills|d2b562dd4a0aa1a8cf7d6a35b6719318cf372c51|MIT|three.js/Remotion reel styles (3D subset installed)|skills/luminous-cosmos-3d skills/glass-bubble-3d skills/iso-diorama-3d
+jdjf39_video-creator-skills|https://github.com/jdjf39/video-creator-skills|14eff9f5a5d65470d9c3151d13a8aa96a8ef6968|MIT / Apache-2.0|video watch, 9:16 reel editing, motion design|skills/*
+mos-ski_motion-video-skill|https://github.com/mos-ski/motion-video-skill|9d0c6669632adba1f74a29cc23c4db39377b5792|MIT|Remotion motion-graphics pipeline|.=motion-video
+RoboDrozd_wiggy|https://github.com/RoboDrozd/wiggy|e2cf72eec598fab4be3894a5e7bcb9962b803402|MIT + Commons Clause|XPBD soft-body Geometry Nodes asset (.blend)|-
+Dor5hacham_claude-motion-studio|https://github.com/Dor5hacham/claude-motion-studio|4a5ef797eb4e966e1a0a3b2712643761369d776a|All rights reserved (read-only reference)|catalog of Blender/FFmpeg technique scripts|-
+teamipc_blender-mcp|https://github.com/teamipc/blender-mcp|089c9f62f7c40aee60117046214635e561d5352f|MIT|blender-mcp 1.8.7 MCP server + addon|-
+AndreiFlau_blender-mcp-skill|https://github.com/AndreiFlau/blender-mcp-skill|3a2fbaa3688c807fb3b4f714d9464b835c4b1317|GPL-3.0-or-later|live-Blender bridge skill (bmcp protocol)|.=blender-mcp

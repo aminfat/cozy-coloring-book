@@ -1,0 +1,18 @@
+#!/usr/bin/env bash
+# MCP entry point registered in Claude Code as server "blender".
+# 1) starts the headless Blender host (if nothing listens on $BLENDER_PORT), 2) execs the
+# blender-mcp server (pinned clone, own venv) with telemetry disabled.
+STUDIO_HOME="${STUDIO_HOME:-$HOME/3d-studio}"
+PORT="${BLENDER_PORT:-9876}"
+export DISABLE_TELEMETRY=true BLENDER_MCP_DISABLE_TELEMETRY=true MCP_DISABLE_TELEMETRY=true
+export BLENDER_HOST=127.0.0.1 BLENDER_PORT="$PORT"
+
+listening() { (exec 3<>"/dev/tcp/127.0.0.1/$PORT") 2>/dev/null; }
+
+if [ -x "$STUDIO_HOME/.venv/bin/python" ] && ! listening; then
+  mkdir -p "$STUDIO_HOME/logs"
+  nohup "$STUDIO_HOME/.venv/bin/python" "$STUDIO_HOME/lib/blender_host.py" --port "$PORT" \
+    >>"$STUDIO_HOME/logs/blender_host.log" 2>&1 &
+  for _ in $(seq 1 60); do listening && break; sleep 0.5; done
+fi
+exec "$STUDIO_HOME/mcp-venv/bin/blender-mcp" "$@"
