@@ -1,0 +1,16 @@
+{
+  "style": "paris",
+  "size": [1920, 1080],
+  "fps": 30,
+  "music": null,
+  "clips": [
+    {"src": "rush1.mp4", "start": 2.0, "dur": 1.6, "fx": "zoom"},
+    {"src": "rush2.mp4", "start": 0.0, "dur": 0.4},
+    {"src": "rush3.mp4", "start": 1.0, "dur": 0.5, "fx": "whip"},
+    {"src": "rush4.mp4", "start": 0.5, "dur": 0.15, "fx": "flash"}
+  ],
+  "titles": [
+    {"kind": "big", "text": "PARIS", "small": "NIGHTS IN", "t": 0.0, "dur": 1.6},
+    {"kind": "outline", "text": "WHAT!", "t": 2.0, "dur": 0.6}
+  ]
+}
