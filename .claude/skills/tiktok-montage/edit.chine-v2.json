@@ -1,0 +1,288 @@
+{
+ "style": "china2",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 30,
+ "rush_audio": 0.3,
+ "fade_out": 0.6,
+ "clips": [
+  {
+   "src": "/root/.claude/uploads/7b8cdbea-68c6-5835-bc6e-960e4a2ceb4b/b3fa4a6e-IMG_2995.mov",
+   "start": 9.8,
+   "dur": 2.2,
+   "fx": "zoom",
+   "dir": -1
+  },
+  {
+   "src": "/root/.claude/uploads/7b8cdbea-68c6-5835-bc6e-960e4a2ceb4b/b7524206-IMG_2961.mp4",
+   "start": 2.0,
+   "dur": 0.9,
+   "fx": "flash",
+   "dir": 1
+  },
+  {
+   "src": "/root/.claude/uploads/7b8cdbea-68c6-5835-bc6e-960e4a2ceb4b/b7524206-IMG_2961.mp4",
+   "start": 16.6,
+   "dur": 0.6,
+   "fx": "strobe",
+   "dir": -1
+  },
+  {
+   "src": "/root/.claude/uploads/7b8cdbea-68c6-5835-bc6e-960e4a2ceb4b/b7524206-IMG_2961.mp4",
+   "start": 19.0,
+   "dur": 0.7,
+   "fx": "whip",
+   "dir": 1
+  },
+  {
+   "src": "/root/.claude/uploads/7b8cdbea-68c6-5835-bc6e-960e4a2ceb4b/a0c32a90-IMG_2962.mp4",
+   "start": 2.5,
+   "dur": 0.8,
+   "fx": "flash",
+   "dir": -1
+  },
+  {
+   "src": "/root/.claude/uploads/7b8cdbea-68c6-5835-bc6e-960e4a2ceb4b/a0c32a90-IMG_2962.mp4",
+   "start": 8.0,
+   "dur": 0.6,
+   "fx": "glitch",
+   "dir": 1
+  },
+  {
+   "src": "/root/.claude/uploads/7b8cdbea-68c6-5835-bc6e-960e4a2ceb4b/a0c32a90-IMG_2962.mp4",
+   "start": 14.0,
+   "dur": 0.5,
+   "fx": "shake",
+   "dir": -1
+  },
+  {
+   "src": "/root/.claude/uploads/7b8cdbea-68c6-5835-bc6e-960e4a2ceb4b/d38b9207-IMG_2964.mov",
+   "start": 0.3,
+   "dur": 1.0,
+   "fx": "flash",
+   "dir": 1
+  },
+  {
+   "src": "/root/.claude/uploads/7b8cdbea-68c6-5835-bc6e-960e4a2ceb4b/d38b9207-IMG_2964.mov",
+   "start": 3.5,
+   "dur": 0.6,
+   "fx": "whip",
+   "dir": -1
+  },
+  {
+   "src": "/root/.claude/uploads/7b8cdbea-68c6-5835-bc6e-960e4a2ceb4b/13a350cc-IMG_2966.mov",
+   "start": 0.2,
+   "dur": 0.8,
+   "fx": "flash",
+   "dir": 1
+  },
+  {
+   "src": "/root/.claude/uploads/7b8cdbea-68c6-5835-bc6e-960e4a2ceb4b/6ccadcaa-IMG_2970.mov",
+   "start": 0,
+   "dur": 0.5,
+   "fx": "whip",
+   "dir": -1
+  },
+  {
+   "src": "/root/.claude/uploads/7b8cdbea-68c6-5835-bc6e-960e4a2ceb4b/13a350cc-IMG_2966.mov",
+   "start": 3.0,
+   "dur": 0.5,
+   "fx": "strobe",
+   "dir": 1
+  },
+  {
+   "src": "/root/.claude/uploads/7b8cdbea-68c6-5835-bc6e-960e4a2ceb4b/6ccadcaa-IMG_2970.mov",
+   "start": 3.2,
+   "dur": 0.5,
+   "fx": "glitch",
+   "dir": -1
+  },
+  {
+   "src": "/root/.claude/uploads/7b8cdbea-68c6-5835-bc6e-960e4a2ceb4b/80775479-IMG_2974.mov",
+   "start": 0,
+   "dur": 0.4,
+   "fx": "whip",
+   "dir": 1
+  },
+  {
+   "src": "/root/.claude/uploads/7b8cdbea-68c6-5835-bc6e-960e4a2ceb4b/80775479-IMG_2974.mov",
+   "start": 2.5,
+   "dur": 0.6,
+   "fx": "shake",
+   "dir": -1
+  },
+  {
+   "src": "/root/.claude/uploads/7b8cdbea-68c6-5835-bc6e-960e4a2ceb4b/ddd70edb-IMG_2981.mov",
+   "start": 0,
+   "dur": 0.5,
+   "fx": "flash",
+   "dir": 1
+  },
+  {
+   "src": "/root/.claude/uploads/7b8cdbea-68c6-5835-bc6e-960e4a2ceb4b/6ccadcaa-IMG_2970.mov",
+   "start": 6,
+   "dur": 0.5,
+   "fx": "whip",
+   "dir": -1
+  },
+  {
+   "src": "/root/.claude/uploads/7b8cdbea-68c6-5835-bc6e-960e4a2ceb4b/33150620-IMG_2987.mp4",
+   "start": 4.5,
+   "dur": 1.0,
+   "fx": "flash",
+   "dir": 1
+  },
+  {
+   "src": "/root/.claude/uploads/7b8cdbea-68c6-5835-bc6e-960e4a2ceb4b/33150620-IMG_2987.mp4",
+   "start": 10,
+   "dur": 0.6,
+   "fx": "glitch",
+   "dir": -1
+  },
+  {
+   "src": "/root/.claude/uploads/7b8cdbea-68c6-5835-bc6e-960e4a2ceb4b/33150620-IMG_2987.mp4",
+   "start": 14,
+   "dur": 0.7,
+   "fx": "whip",
+   "dir": 1
+  },
+  {
+   "src": "/root/.claude/uploads/7b8cdbea-68c6-5835-bc6e-960e4a2ceb4b/33150620-IMG_2987.mp4",
+   "start": 17.5,
+   "dur": 0.9,
+   "fx": "flash",
+   "dir": -1
+  },
+  {
+   "src": "/root/.claude/uploads/7b8cdbea-68c6-5835-bc6e-960e4a2ceb4b/ffc6cd66-IMG_2994.mov",
+   "start": 0.5,
+   "dur": 0.7,
+   "fx": "whip",
+   "dir": 1
+  },
+  {
+   "src": "/root/.claude/uploads/7b8cdbea-68c6-5835-bc6e-960e4a2ceb4b/b3fa4a6e-IMG_2995.mov",
+   "start": 10.0,
+   "dur": 0.8,
+   "fx": "flash",
+   "dir": -1
+  },
+  {
+   "src": "/root/.claude/uploads/7b8cdbea-68c6-5835-bc6e-960e4a2ceb4b/4b8b6a65-IMG_2996.mov",
+   "start": 0.2,
+   "dur": 0.5,
+   "fx": "strobe",
+   "dir": 1
+  },
+  {
+   "src": "/root/.claude/uploads/7b8cdbea-68c6-5835-bc6e-960e4a2ceb4b/4b8b6a65-IMG_2996.mov",
+   "start": 2.5,
+   "dur": 0.5,
+   "fx": "whip",
+   "dir": -1
+  },
+  {
+   "src": "/root/.claude/uploads/7b8cdbea-68c6-5835-bc6e-960e4a2ceb4b/b3fa4a6e-IMG_2995.mov",
+   "start": 2,
+   "dur": 0.5,
+   "fx": "glitch",
+   "dir": 1
+  },
+  {
+   "src": "/root/.claude/uploads/7b8cdbea-68c6-5835-bc6e-960e4a2ceb4b/e1428b03-IMG_3006.mov",
+   "start": 3.0,
+   "dur": 0.9,
+   "fx": "flash",
+   "dir": -1
+  },
+  {
+   "src": "/root/.claude/uploads/7b8cdbea-68c6-5835-bc6e-960e4a2ceb4b/e1428b03-IMG_3006.mov",
+   "start": 16.5,
+   "dur": 0.4,
+   "fx": "whip",
+   "dir": 1
+  },
+  {
+   "src": "/root/.claude/uploads/7b8cdbea-68c6-5835-bc6e-960e4a2ceb4b/a0770d70-IMG_3010.mov",
+   "start": 5.5,
+   "dur": 1.2,
+   "fx": "flash",
+   "dir": -1
+  },
+  {
+   "src": "/root/.claude/uploads/7b8cdbea-68c6-5835-bc6e-960e4a2ceb4b/a0770d70-IMG_3010.mov",
+   "start": 7.5,
+   "dur": 1.7,
+   "fx": "zoom",
+   "dir": 1
+  }
+ ],
+ "titles": [
+  {
+   "kind": "hook",
+   "t": 0.1,
+   "dur": 2.1,
+   "y": 0.3,
+   "lines": [
+    [
+     "CHINE",
+     0.08
+    ],
+    [
+     "CANGGU",
+     0.17
+    ]
+   ]
+  },
+  {
+   "kind": "hook",
+   "t": 2.3,
+   "dur": 1.5,
+   "y": 0.66,
+   "lines": [
+    [
+     "7H",
+     0.17
+    ],
+    [
+     "RÉVEIL",
+     0.08
+    ]
+   ]
+  },
+  {
+   "kind": "hook",
+   "t": 6.4,
+   "dur": 1.6,
+   "y": 0.66,
+   "lines": [
+    [
+     "9H",
+     0.17
+    ],
+    [
+     "SUR LA ROUTE",
+     0.08
+    ]
+   ]
+  },
+  {
+   "kind": "hook",
+   "t": 12.3,
+   "dur": 1.6,
+   "y": 0.66,
+   "lines": [
+    [
+     "13H",
+     0.17
+    ],
+    [
+     "VISITE CHEZ LE FOURNISSEUR",
+     0.05
+    ]
+   ]
+  }
+ ]
+}
