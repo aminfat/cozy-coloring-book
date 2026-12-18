@@ -1,0 +1,253 @@
+{
+ "style": "china",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 30,
+ "rush_audio": 0.35,
+ "clips": [
+  {
+   "src": "/root/.claude/uploads/7b8cdbea-68c6-5835-bc6e-960e4a2ceb4b/b7524206-IMG_2961.mp4",
+   "start": 2.0,
+   "dur": 1.3,
+   "fx": "zoom"
+  },
+  {
+   "src": "/root/.claude/uploads/7b8cdbea-68c6-5835-bc6e-960e4a2ceb4b/b7524206-IMG_2961.mp4",
+   "start": 16.5,
+   "dur": 1.0,
+   "fx": ""
+  },
+  {
+   "src": "/root/.claude/uploads/7b8cdbea-68c6-5835-bc6e-960e4a2ceb4b/b7524206-IMG_2961.mp4",
+   "start": 19.0,
+   "dur": 1.0,
+   "fx": ""
+  },
+  {
+   "src": "/root/.claude/uploads/7b8cdbea-68c6-5835-bc6e-960e4a2ceb4b/a0c32a90-IMG_2962.mp4",
+   "start": 2.5,
+   "dur": 1.1,
+   "fx": ""
+  },
+  {
+   "src": "/root/.claude/uploads/7b8cdbea-68c6-5835-bc6e-960e4a2ceb4b/a0c32a90-IMG_2962.mp4",
+   "start": 8.0,
+   "dur": 1.0,
+   "fx": ""
+  },
+  {
+   "src": "/root/.claude/uploads/7b8cdbea-68c6-5835-bc6e-960e4a2ceb4b/a0c32a90-IMG_2962.mp4",
+   "start": 14.0,
+   "dur": 0.8,
+   "fx": "whip"
+  },
+  {
+   "src": "/root/.claude/uploads/7b8cdbea-68c6-5835-bc6e-960e4a2ceb4b/d38b9207-IMG_2964.mov",
+   "start": 0.3,
+   "dur": 1.3,
+   "fx": ""
+  },
+  {
+   "src": "/root/.claude/uploads/7b8cdbea-68c6-5835-bc6e-960e4a2ceb4b/d38b9207-IMG_2964.mov",
+   "start": 3.5,
+   "dur": 1.0,
+   "fx": ""
+  },
+  {
+   "src": "/root/.claude/uploads/7b8cdbea-68c6-5835-bc6e-960e4a2ceb4b/13a350cc-IMG_2966.mov",
+   "start": 0,
+   "dur": 1.1,
+   "fx": "whip"
+  },
+  {
+   "src": "/root/.claude/uploads/7b8cdbea-68c6-5835-bc6e-960e4a2ceb4b/13a350cc-IMG_2966.mov",
+   "start": 3,
+   "dur": 0.8,
+   "fx": ""
+  },
+  {
+   "src": "/root/.claude/uploads/7b8cdbea-68c6-5835-bc6e-960e4a2ceb4b/6ccadcaa-IMG_2970.mov",
+   "start": 0,
+   "dur": 1.0,
+   "fx": ""
+  },
+  {
+   "src": "/root/.claude/uploads/7b8cdbea-68c6-5835-bc6e-960e4a2ceb4b/6ccadcaa-IMG_2970.mov",
+   "start": 3,
+   "dur": 0.7,
+   "fx": "whip"
+  },
+  {
+   "src": "/root/.claude/uploads/7b8cdbea-68c6-5835-bc6e-960e4a2ceb4b/6ccadcaa-IMG_2970.mov",
+   "start": 6,
+   "dur": 0.7,
+   "fx": ""
+  },
+  {
+   "src": "/root/.claude/uploads/7b8cdbea-68c6-5835-bc6e-960e4a2ceb4b/80775479-IMG_2974.mov",
+   "start": 0,
+   "dur": 0.5,
+   "fx": "whip"
+  },
+  {
+   "src": "/root/.claude/uploads/7b8cdbea-68c6-5835-bc6e-960e4a2ceb4b/80775479-IMG_2974.mov",
+   "start": 2.5,
+   "dur": 1.0,
+   "fx": ""
+  },
+  {
+   "src": "/root/.claude/uploads/7b8cdbea-68c6-5835-bc6e-960e4a2ceb4b/ddd70edb-IMG_2981.mov",
+   "start": 0,
+   "dur": 0.9,
+   "fx": ""
+  },
+  {
+   "src": "/root/.claude/uploads/7b8cdbea-68c6-5835-bc6e-960e4a2ceb4b/13a350cc-IMG_2966.mov",
+   "start": 5.5,
+   "dur": 0.6,
+   "fx": ""
+  },
+  {
+   "src": "/root/.claude/uploads/7b8cdbea-68c6-5835-bc6e-960e4a2ceb4b/33150620-IMG_2987.mp4",
+   "start": 4.5,
+   "dur": 1.1,
+   "fx": ""
+  },
+  {
+   "src": "/root/.claude/uploads/7b8cdbea-68c6-5835-bc6e-960e4a2ceb4b/33150620-IMG_2987.mp4",
+   "start": 10,
+   "dur": 0.8,
+   "fx": ""
+  },
+  {
+   "src": "/root/.claude/uploads/7b8cdbea-68c6-5835-bc6e-960e4a2ceb4b/33150620-IMG_2987.mp4",
+   "start": 14,
+   "dur": 1.0,
+   "fx": "glitch"
+  },
+  {
+   "src": "/root/.claude/uploads/7b8cdbea-68c6-5835-bc6e-960e4a2ceb4b/33150620-IMG_2987.mp4",
+   "start": 17.5,
+   "dur": 1.3,
+   "fx": "zoom"
+  },
+  {
+   "src": "/root/.claude/uploads/7b8cdbea-68c6-5835-bc6e-960e4a2ceb4b/ffc6cd66-IMG_2994.mov",
+   "start": 0.5,
+   "dur": 0.9,
+   "fx": "whip"
+  },
+  {
+   "src": "/root/.claude/uploads/7b8cdbea-68c6-5835-bc6e-960e4a2ceb4b/b3fa4a6e-IMG_2995.mov",
+   "start": 10,
+   "dur": 1.4,
+   "fx": ""
+  },
+  {
+   "src": "/root/.claude/uploads/7b8cdbea-68c6-5835-bc6e-960e4a2ceb4b/b3fa4a6e-IMG_2995.mov",
+   "start": 2,
+   "dur": 0.8,
+   "fx": ""
+  },
+  {
+   "src": "/root/.claude/uploads/7b8cdbea-68c6-5835-bc6e-960e4a2ceb4b/4b8b6a65-IMG_2996.mov",
+   "start": 0.2,
+   "dur": 0.8,
+   "fx": ""
+  },
+  {
+   "src": "/root/.claude/uploads/7b8cdbea-68c6-5835-bc6e-960e4a2ceb4b/4b8b6a65-IMG_2996.mov",
+   "start": 2.5,
+   "dur": 0.8,
+   "fx": ""
+  },
+  {
+   "src": "/root/.claude/uploads/7b8cdbea-68c6-5835-bc6e-960e4a2ceb4b/e1428b03-IMG_3006.mov",
+   "start": 3.0,
+   "dur": 1.3,
+   "fx": ""
+  },
+  {
+   "src": "/root/.claude/uploads/7b8cdbea-68c6-5835-bc6e-960e4a2ceb4b/e1428b03-IMG_3006.mov",
+   "start": 16.5,
+   "dur": 0.5,
+   "fx": "whip"
+  },
+  {
+   "src": "/root/.claude/uploads/7b8cdbea-68c6-5835-bc6e-960e4a2ceb4b/a0770d70-IMG_3010.mov",
+   "start": 5.5,
+   "dur": 1.5,
+   "fx": ""
+  },
+  {
+   "src": "/root/.claude/uploads/7b8cdbea-68c6-5835-bc6e-960e4a2ceb4b/a0770d70-IMG_3010.mov",
+   "start": 7.5,
+   "dur": 1.8,
+   "fx": "zoom"
+  }
+ ],
+ "titles": [
+  {
+   "kind": "hook",
+   "t": 0,
+   "dur": 4.2,
+   "y": 0.09,
+   "lines": [
+    [
+     "1 AN POUR FAIRE",
+     0.085
+    ],
+    [
+     "10 000€",
+     0.19
+    ],
+    [
+     "PAR MOIS",
+     0.12
+    ],
+    [
+     "POSSIBLE OU PAS ?",
+     0.085
+    ]
+   ]
+  },
+  {
+   "kind": "time",
+   "text": "07:00  Réveil",
+   "t": 0.15,
+   "dur": 1.6
+  },
+  {
+   "kind": "time",
+   "text": "09:00  En route",
+   "t": 6.35,
+   "dur": 1.6
+  },
+  {
+   "kind": "time",
+   "text": "10:00  Le marché",
+   "t": 8.65,
+   "dur": 1.6
+  },
+  {
+   "kind": "time",
+   "text": "13:00  Fournisseurs",
+   "t": 15.95,
+   "dur": 1.6
+  },
+  {
+   "kind": "time",
+   "text": "17:00  Retour",
+   "t": 20.15,
+   "dur": 1.6
+  },
+  {
+   "kind": "time",
+   "text": "19:00  Fin de journée",
+   "t": 24.85,
+   "dur": 1.6
+  }
+ ]
+}
